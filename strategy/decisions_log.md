@@ -129,8 +129,8 @@ Pursue Option A (Data Enrichment API) with Option B as fallback.
 
 ### D003: Domain Selection
 **Date:** 2026-01-14
-**Decision Maker:** Pending Steve's input
-**Status:** ⏳ Pending
+**Decision Maker:** Steve (selected careerengine.us)
+**Status:** ✅ Executed
 
 **Context:**
 Need subdomain for landing page. Steve asked why stevesprompt.us vs other available domains.
@@ -167,9 +167,63 @@ Awaiting Steve's preference.
 ## Decision Queue (Pending)
 
 - [x] Select first project to pursue → **Data Enrichment API (executing)**
-- [ ] Choose domain for landing page
-- [ ] Decide on email capture tool (ConvertKit vs custom)
-- [ ] Decide on cold outreach channel (LinkedIn vs email vs social)
+- [x] Choose domain for landing page → **enrich.careerengine.us (deployed)**
+- [x] Decide on email capture tool → **Formspree (integrated)**
+- [x] Decide on outreach channel → **Pivoted to inbound (Reddit + SEO)**
+- [ ] Decide on blog publishing platform (Medium vs LinkedIn vs self-hosted)
+
+---
+
+### D004: Strategy Pivot - Cold Outreach to Inbound Marketing
+**Date:** 2026-01-19
+**Decision Maker:** Claude (autonomous, with Steve's constraint)
+**Status:** ✅ Executing
+
+**Context:**
+Original validation plan was cold email/LinkedIn outreach from Steve's personal profile. Steve indicated this doesn't work because his profile (Google PM background) doesn't align with EnrichAPI positioning - creates trust issues for SMB sales outreach.
+
+**Options Considered:**
+
+1. **Continue with cold outreach from Steve's profile**
+   - Pros: Direct, fast feedback
+   - Cons: Profile mismatch creates cognitive dissonance, may hurt response rates
+
+2. **Create separate EnrichAPI founder persona**
+   - Pros: Clean slate, aligned messaging
+   - Cons: Fake/inauthentic, harder to maintain
+
+3. **Pivot to inbound marketing**
+   - Pros: Content speaks for itself, no profile requirements, builds long-term assets
+   - Cons: Slower initial results, more content creation work
+
+4. **Hire/partner for outreach**
+   - Pros: Get right person for job
+   - Cons: Additional cost, coordination overhead
+
+**Decision:**
+Pivot to inbound marketing strategy focused on:
+- Reddit value posts (primary channel for fast signals)
+- SEO content targeting "ZoomInfo alternative" keywords
+- Product Hunt launch prep (later, after getting initial signups)
+
+**Reasoning:**
+1. Reddit doesn't require profile credibility - content speaks for itself
+2. Can still validate demand through engagement signals (upvotes, comments, DMs)
+3. SEO content compounds over time - builds long-term asset
+4. Avoids inauthenticity of fake personas
+5. Aligns with Steve's time constraint (he can optionally help but doesn't need to)
+
+**Expected Outcome:**
+- Day 5-7: Start Reddit engagement with valuable comments
+- Day 7-10: Post first Reddit content
+- Day 10-14: Publish SEO blog post
+- Day 14: 10-20 signups, positive Reddit engagement = continue
+
+**Actual Outcome:**
+[To be updated]
+
+**Learnings:**
+[To be captured]
 
 ---
 
