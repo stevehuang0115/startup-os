@@ -1,0 +1,8 @@
+{
+  "name": "enrichapi-web",
+  "version": "1.0.3",
+  "description": "EnrichAPI landing page - Data enrichment at 80% less than ZoomInfo",
+  "scripts": {
+    "deploy:prod": "docker build -t dr.careerengine.dev/enrichapi-web:1.0.0 . && docker push dr.careerengine.dev/enrichapi-web:1.0.0"
+  }
+}

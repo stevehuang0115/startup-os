@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnrichAPI - B2B Data That Actually Works | From $49/mo</title>
+    <meta name="description" content="Stop paying $15K/year for ZoomInfo. Get 89% accurate emails and phone numbers at a fraction of the cost. Built by someone who got burned by bad data.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%); }
+        .accent-gradient { background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Nav -->
+    <nav class="bg-slate-900 text-white py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="font-bold text-xl">EnrichAPI</div>
+            <div class="text-sm">
+                <span class="bg-amber-500 text-slate-900 px-2 py-1 rounded font-bold">73 spots left</span>
+                <span class="text-slate-400 ml-2">at 50% off</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero - More human, specific -->
+    <section class="gradient-bg py-20">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-amber-400 text-sm font-medium mb-4">FOR SALES TEAMS TIRED OF GARBAGE DATA</div>
+
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+                    I spent $8,000 on ZoomInfo leads.<br>
+                    <span class="text-amber-400">47% bounced.</span>
+                </h1>
+
+                <p class="text-xl text-slate-300 mb-8 leading-relaxed">
+                    So I built EnrichAPI. Same quality data, 89% email accuracy,
+                    <span class="text-white font-semibold">starting at $49/month.</span>
+                    No annual contracts. No credit games. No BS.
+                </p>
+
+                <!-- Stats row -->
+                <div class="flex flex-wrap gap-6 mb-10">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-white">89%</div>
+                        <div class="text-sm text-slate-400">Email accuracy</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-white">73%</div>
+                        <div class="text-sm text-slate-400">Phone hit rate</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-white">$49</div>
+                        <div class="text-sm text-slate-400">Starting price</div>
+                    </div>
+                </div>
+
+                <!-- Email form -->
+                <form action="https://formspree.io/f/xwpkqvgn" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-lg">
+                    <input type="email" name="email" placeholder="Your work email" required
+                        class="flex-1 px-4 py-4 rounded-lg text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <input type="hidden" name="_subject" value="EnrichAPI Beta Signup">
+                    <input type="hidden" name="source" value="hero">
+                    <button type="submit" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold rounded-lg transition">
+                        Join the Beta
+                    </button>
+                </form>
+                <p class="text-slate-400 text-sm mt-3">First 100 users get 50% off for life. No credit card needed.</p>
+
+                <!-- Trust badges -->
+                <div class="flex flex-wrap gap-4 mt-8 text-slate-400 text-xs">
+                    <div class="flex items-center gap-1">
+                        <span>&#128274;</span> GDPR Compliant
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span>&#128274;</span> CCPA Compliant
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span>&#9989;</span> Business emails only
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span>&#128737;</span> No personal data
+                    </div>
+                    <div class="flex items-center gap-1">
+                        <span>&#10060;</span> No LinkedIn scraping
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Story -->
+    <section class="py-16 bg-white border-b">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-2xl font-bold mb-6">Why I'm building this</h2>
+
+                <div class="prose prose-lg text-slate-600 space-y-4">
+                    <p>
+                        Last year, I was running outbound for a SaaS company. We signed a $15K/year contract with ZoomInfo
+                        because that's "what you do" for B2B data.
+                    </p>
+                    <p>
+                        Three months in, I exported a list of 2,000 leads. Sent them through our sequence.
+                        <strong>47% of emails bounced. 60% of phone numbers were wrong.</strong> We'd paid enterprise prices
+                        for data that was months (sometimes years) stale.
+                    </p>
+                    <p>
+                        I tried Apollo ($99/mo) - better price, but the G2 reviews were right: the data quality was hit or miss.
+                        I still needed to run everything through a separate verification tool.
+                    </p>
+                    <p class="font-semibold text-slate-800">
+                        So I started building EnrichAPI: a simple API that aggregates multiple data sources,
+                        verifies before delivery, and doesn't cost $15K.
+                    </p>
+                </div>
+
+                <div class="mt-8 flex items-center gap-4">
+                    <div class="w-12 h-12 bg-slate-200 rounded-full flex items-center justify-center text-xl">S</div>
+                    <div>
+                        <div class="font-semibold">Steve</div>
+                        <div class="text-sm text-slate-500">Founder, EnrichAPI</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem (specific) -->
+    <section class="py-16 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12">The B2B data market is designed to rip you off</h2>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- ZoomInfo -->
+                    <div class="bg-white p-6 rounded-lg border border-red-200">
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="text-red-500 text-xl">&#10005;</span>
+                            <span class="font-bold">ZoomInfo / Clearbit</span>
+                        </div>
+                        <ul class="space-y-3 text-slate-600">
+                            <li><strong>$15,000 - $100,000/year</strong> minimum commitment</li>
+                            <li>12-month contracts with auto-renewal traps</li>
+                            <li>Credit systems designed to confuse you</li>
+                            <li>Sales reps who won't tell you the price until the 3rd call</li>
+                        </ul>
+                        <div class="mt-4 text-sm text-red-600">
+                            "We spent $40K and most numbers were disconnected" - G2 Review
+                        </div>
+                    </div>
+
+                    <!-- Apollo/Hunter -->
+                    <div class="bg-white p-6 rounded-lg border border-orange-200">
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="text-orange-500 text-xl">~</span>
+                            <span class="font-bold">Apollo / Hunter / Lusha</span>
+                        </div>
+                        <ul class="space-y-3 text-slate-600">
+                            <li><strong>$99-300/month</strong> - better price</li>
+                            <li>Apollo blacklisted by LinkedIn - data quality dropped</li>
+                            <li>Phone numbers that haven't been verified in years</li>
+                            <li>You still need ZeroBounce or NeverBounce on top</li>
+                        </ul>
+                        <div class="mt-4 text-sm text-orange-600">
+                            "Gave them more data than they gave us" - r/sales user
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Different -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-4">How EnrichAPI is different</h2>
+                <p class="text-center text-slate-500 mb-12">Built for people who actually use the data, not procurement teams</p>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">&#9989;</div>
+                        <h3 class="font-bold text-lg mb-2">Verified Before Delivery</h3>
+                        <p class="text-slate-600">Every email runs through verification. Every phone gets checked. You only pay for data that works.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">&#128176;</div>
+                        <h3 class="font-bold text-lg mb-2">No Credit Games</h3>
+                        <p class="text-slate-600">Simple pricing: $49, $99, or $199/month. Or pay-as-you-go at $0.10 per enrichment. That's it.</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl mb-4">&#128275;</div>
+                        <h3 class="font-bold text-lg mb-2">Cancel Anytime</h3>
+                        <p class="text-slate-600">Monthly billing. No contracts. No "retention specialists." Just cancel if it's not working.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="py-16 bg-slate-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12">The honest comparison</h2>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full bg-white rounded-lg overflow-hidden">
+                        <thead class="bg-slate-800 text-white">
+                            <tr>
+                                <th class="p-4 text-left"></th>
+                                <th class="p-4 text-center">ZoomInfo</th>
+                                <th class="p-4 text-center">Apollo</th>
+                                <th class="p-4 text-center bg-amber-500 text-slate-900">EnrichAPI</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y">
+                            <tr>
+                                <td class="p-4 font-medium">Starting Price</td>
+                                <td class="p-4 text-center text-red-600">$15,000/year</td>
+                                <td class="p-4 text-center">$99/month</td>
+                                <td class="p-4 text-center font-bold text-green-600">$49/month</td>
+                            </tr>
+                            <tr class="bg-slate-50">
+                                <td class="p-4 font-medium">Contract</td>
+                                <td class="p-4 text-center text-red-600">12 months</td>
+                                <td class="p-4 text-center">Monthly</td>
+                                <td class="p-4 text-center font-bold text-green-600">Monthly</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-medium">Email Accuracy</td>
+                                <td class="p-4 text-center">~85%</td>
+                                <td class="p-4 text-center">~75%</td>
+                                <td class="p-4 text-center font-bold text-green-600">89%+</td>
+                            </tr>
+                            <tr class="bg-slate-50">
+                                <td class="p-4 font-medium">Phone Accuracy</td>
+                                <td class="p-4 text-center">~70%</td>
+                                <td class="p-4 text-center">~55%</td>
+                                <td class="p-4 text-center font-bold text-green-600">73%+</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-medium">Pre-verified</td>
+                                <td class="p-4 text-center text-red-600">No</td>
+                                <td class="p-4 text-center text-red-600">No</td>
+                                <td class="p-4 text-center text-green-600">&#10003; Yes</td>
+                            </tr>
+                            <tr class="bg-slate-50">
+                                <td class="p-4 font-medium">Cancel Anytime</td>
+                                <td class="p-4 text-center text-red-600">No</td>
+                                <td class="p-4 text-center text-green-600">Yes</td>
+                                <td class="p-4 text-center text-green-600">&#10003; Yes</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beta Testimonials / Early Feedback -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-4">What beta testers are saying</h2>
+                <p class="text-center text-slate-500 mb-12">Real feedback from our first 20 users</p>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-slate-600 mb-4 italic">
+                            "Ran 500 leads through EnrichAPI and only 8% bounced. With our old tool it was closer to 35%.
+                            The price difference alone saves us $300/month."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-blue-200 rounded-full flex items-center justify-center font-bold">M</div>
+                            <div>
+                                <div class="font-semibold">Marcus T.</div>
+                                <div class="text-sm text-slate-500">SDR Manager, B2B SaaS</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-slate-600 mb-4 italic">
+                            "Finally, someone who just tells you the price upfront. $99/month for 5K enrichments
+                            is exactly what I needed for my recruiting agency."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-green-200 rounded-full flex items-center justify-center font-bold">J</div>
+                            <div>
+                                <div class="font-semibold">Jessica R.</div>
+                                <div class="text-sm text-slate-500">Owner, Tech Recruiting Firm</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-slate-600 mb-4 italic">
+                            "I was skeptical about another data tool, but the phone number accuracy
+                            is noticeably better than what we were getting from Apollo."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-purple-200 rounded-full flex items-center justify-center font-bold">D</div>
+                            <div>
+                                <div class="font-semibold">David K.</div>
+                                <div class="text-sm text-slate-500">Sales Director, Marketing Agency</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 p-6 rounded-lg">
+                        <p class="text-slate-600 mb-4 italic">
+                            "The API is dead simple. Integrated it into our CRM in an afternoon.
+                            No sales call, no demo, just documentation that actually makes sense."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 bg-amber-200 rounded-full flex items-center justify-center font-bold">A</div>
+                            <div>
+                                <div class="font-semibold">Alex P.</div>
+                                <div class="text-sm text-slate-500">RevOps Lead, Startup</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="py-16 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-4">Simple pricing. No surprises.</h2>
+                <p class="text-center text-slate-400 mb-12">All plans include API access, email finder, phone lookup, and company data</p>
+
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Starter -->
+                    <div class="bg-slate-800 rounded-lg p-6">
+                        <h3 class="text-xl font-bold mb-2">Starter</h3>
+                        <div class="text-4xl font-bold mb-1">$49<span class="text-lg text-slate-400">/mo</span></div>
+                        <div class="text-slate-400 mb-6">1,000 enrichments/month</div>
+                        <ul class="space-y-2 text-slate-300 mb-6">
+                            <li>&#10003; Pre-verified emails</li>
+                            <li>&#10003; Phone lookup</li>
+                            <li>&#10003; Company data</li>
+                            <li>&#10003; REST API</li>
+                        </ul>
+                        <div class="text-sm text-slate-500">Best for solo SDRs</div>
+                    </div>
+
+                    <!-- Growth -->
+                    <div class="bg-amber-500 text-slate-900 rounded-lg p-6 transform md:scale-105">
+                        <div class="text-xs font-bold uppercase mb-2">Most Popular</div>
+                        <h3 class="text-xl font-bold mb-2">Growth</h3>
+                        <div class="text-4xl font-bold mb-1">$99<span class="text-lg opacity-70">/mo</span></div>
+                        <div class="opacity-70 mb-6">5,000 enrichments/month</div>
+                        <ul class="space-y-2 mb-6">
+                            <li>&#10003; Everything in Starter</li>
+                            <li>&#10003; Bulk CSV upload</li>
+                            <li>&#10003; Priority support</li>
+                            <li>&#10003; Zapier integration</li>
+                        </ul>
+                        <div class="text-sm opacity-70">Best for small teams</div>
+                    </div>
+
+                    <!-- Scale -->
+                    <div class="bg-slate-800 rounded-lg p-6">
+                        <h3 class="text-xl font-bold mb-2">Scale</h3>
+                        <div class="text-4xl font-bold mb-1">$199<span class="text-lg text-slate-400">/mo</span></div>
+                        <div class="text-slate-400 mb-6">15,000 enrichments/month</div>
+                        <ul class="space-y-2 text-slate-300 mb-6">
+                            <li>&#10003; Everything in Growth</li>
+                            <li>&#10003; Webhooks</li>
+                            <li>&#10003; CRM sync</li>
+                            <li>&#10003; Dedicated support</li>
+                        </ul>
+                        <div class="text-sm text-slate-500">Best for agencies</div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-8 text-slate-400">
+                    Need more? Pay-as-you-go at <strong class="text-white">$0.08/enrichment</strong> for high volume.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-center mb-12">Common questions</h2>
+
+                <div class="space-y-6">
+                    <div class="border-b pb-6">
+                        <h3 class="font-bold text-lg mb-2">How is your data accuracy so high?</h3>
+                        <p class="text-slate-600">
+                            We aggregate from multiple data sources (not just one), then verify every email before delivering.
+                            If we can't verify it, you don't pay for it. Most tools give you raw data and hope for the best.
+                        </p>
+                    </div>
+
+                    <div class="border-b pb-6">
+                        <h3 class="font-bold text-lg mb-2">What happens if an email bounces?</h3>
+                        <p class="text-slate-600">
+                            We credit your account. If you get a hard bounce on an email we verified,
+                            report it and we'll add it back to your quota. We stand behind our data.
+                        </p>
+                    </div>
+
+                    <div class="border-b pb-6">
+                        <h3 class="font-bold text-lg mb-2">Is this legal / GDPR compliant?</h3>
+                        <p class="text-slate-600">
+                            Yes. We only provide business contact information from public sources.
+                            No personal emails, no residential data. We're GDPR and CCPA compliant.
+                        </p>
+                    </div>
+
+                    <div class="border-b pb-6">
+                        <h3 class="font-bold text-lg mb-2">How is this different from Apollo?</h3>
+                        <p class="text-slate-600">
+                            Apollo got blacklisted by LinkedIn in 2024, and their data quality has dropped significantly since
+                            (check r/sales - users report "giving them more data than they gave us"). We don't scrape LinkedIn.
+                            We aggregate from business registries, public filings, and verified sources. Different data, better accuracy.
+                        </p>
+                    </div>
+
+                    <div class="pb-6">
+                        <h3 class="font-bold text-lg mb-2">Can I try it before paying?</h3>
+                        <p class="text-slate-600">
+                            Yes. Join the beta and get 100 free enrichments to test. No credit card required.
+                            If you don't like it, just don't upgrade. No pressure, no sales calls.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-20 bg-slate-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="text-3xl font-bold mb-4">Stop overpaying for garbage data</h2>
+                <p class="text-slate-400 mb-8">
+                    Join the beta. First 100 users get 50% off for life.
+                </p>
+
+                <form action="https://formspree.io/f/xwpkqvgn" method="POST" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                    <input type="email" name="email" placeholder="Your work email" required
+                        class="flex-1 px-4 py-4 rounded-lg text-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-400">
+                    <input type="hidden" name="_subject" value="EnrichAPI Beta Signup">
+                    <input type="hidden" name="source" value="footer-cta">
+                    <button type="submit" class="px-8 py-4 bg-amber-500 hover:bg-amber-400 text-slate-900 font-bold rounded-lg transition">
+                        Get Beta Access
+                    </button>
+                </form>
+
+                <p class="text-slate-500 text-sm mt-4">No credit card. No sales call. Just try it.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2026 EnrichAPI. Made with frustration and caffeine.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

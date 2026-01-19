@@ -1,0 +1,10 @@
+# Snapshots Directory
+
+This folder stores point-in-time snapshots of key metrics and dashboards.
+
+Naming convention: YYYY-MM-DD-[description].md
+
+Examples:
+- 2026-01-21-first-customer.md
+- 2026-02-14-pmf-checkpoint.md
+- 2026-04-14-90day-final.md
